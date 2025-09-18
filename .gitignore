@@ -1,0 +1,16 @@
+# Ignore Python venv
+venv/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+
+# Logs and junk
+*.log
+*.tmp
+
+# macOS junk
+.DS_Store
+
+# VS Code settings
+.vscode/
