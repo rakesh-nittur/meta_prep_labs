@@ -1,0 +1,2 @@
+python3 detect_arp_conflicts.py detect_arp_conflicts_sample.txt
+python3 detect_arp_conflicts.py detect_arp_conflicts_sample2.txt
